@@ -1,0 +1,22 @@
+/* TODO */
+body{
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+    background-color: white;
+    align-items: center;
+}
+.button{
+    background-color: rgb(234, 106, 127);
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    border:5px solid rgb(116, 20, 98);
+    transition: all 0.5 ease;
+}
+.button:hover{
+    background-color:  rgb(226, 95, 226);
+    border-color: rgb(129, 23, 109);
+    cursor: pointer;
+}
